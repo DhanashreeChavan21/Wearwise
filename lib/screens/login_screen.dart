@@ -24,7 +24,7 @@ class LoginScreen extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.start,
           children: [
             Padding(
-              padding: EdgeInsets.only(top: 60),
+              padding: EdgeInsets.only(top: 130),
               child: Align(
                 alignment: AlignmentGeometry.topCenter,
                 child:Text(
@@ -46,7 +46,7 @@ class LoginScreen extends StatelessWidget {
               children: [
                 Text(
                   'email address:',
-                  style: TextStyle(fontSize: 16),
+                  style: TextStyle(fontSize: 16),selectionColor: Colors.white70,
                 ),
 
                 SizedBox(width: 10),
@@ -76,7 +76,7 @@ class LoginScreen extends StatelessWidget {
               style: TextStyle(fontSize: 16),
             ),
 
-            SizedBox(width: 10),
+            SizedBox(width: 20),
 
             SizedBox(
               width: 150,
